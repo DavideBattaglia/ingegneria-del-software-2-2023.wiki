@@ -9,6 +9,7 @@ Marco Bertolini (https://github.com/MarcoBertolini1998)
 
 Link allo sprint backlog:
 [Milestone 4](https://docs.google.com/document/d/1nPuM-8mJvaq38wRGazf-ADvMYxeSWDWmGBdxsxJnWlE/edit?usp=sharing)
+
 Branching strategy: useremo una featured based strategy
 
 Definizione di Done:
