@@ -4,7 +4,9 @@ Membri del Team:
 
 
 Mohammad Doghri (https://github.com/MohammadDoghri)
+
 Davide Battaglia (https://github.com/DavideBattaglia)
+
 Marco Bertolini (https://github.com/MarcoBertolini1998)
 
 Link allo sprint backlog:
