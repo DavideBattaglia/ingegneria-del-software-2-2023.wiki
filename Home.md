@@ -22,3 +22,8 @@ Il codice è adeguatamente commentato
 Le richieste delle user stories devono essere soddisfatte almeno in modo essenziale
 Il codice deve essere condiviso su github
 https://docs.google.com/spreadsheets/d/1vbXQQnv6DBWDA3S-jbGIcikTsy4XTv8VRhtxFayY_m0/edit?usp=sharing
+
+
+
+Sprint 1:
+https://docs.google.com/spreadsheets/d/1vsTw-EpXHAbIw0T-XN9pxV8DzcTFY4fyV9VzreHd2pI/edit?usp=sharing
