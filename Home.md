@@ -1,7 +1,5 @@
 Welcome to the ingegneria-del-software-2-2023 wiki!
 
-Questa è una fork della repository che abbiamo usato per collaborare, riscontrando problemi con heroku usando l'altra.
-
 Sezione Introduttiva • Membri del Team:
 
 [Mohammad Doghri](https://github.com/MohammadDoghri)
